@@ -1,71 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Bhajjoray</title>
-    <style>
-        body { font-family: Arial, sans-serif; background:#f7f7f7; color:#333; margin:0; padding:0; }
-        .container { max-width:800px; margin:20px auto; background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); }
-        h1, h2 { color:#444; }
-        h1 { text-align:center; border-bottom:2px solid #eee; padding-bottom:10px; }
-        p, li { line-height:1.6; }
-        ul { margin: 0 0 15px 20px; }
-        a { color:#1a73e8; text-decoration:none; }
-        a:hover { text-decoration:underline; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Bhajjoray</title>
+  <style>
+    :root {
+      --cream: #FAF7F2;
+      --surface: #FFFFFF;
+      --saffron: #E65100;
+      --saffron-soft: #FFF3E0;
+      --text: #2C221E;
+      --muted: #665852;
+      --border: #EFE5D8;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      color: var(--saffron);
+      font-size: 1.9rem;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.25rem;
+      color: var(--saffron);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 16px 0;
+    }
+    .highlight {
+      background: var(--saffron-soft);
+      border-left: 4px solid var(--saffron);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 0.95rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+      text-align: left;
+    }
+    th {
+      background: var(--saffron-soft);
+    }
+    a {
+      color: var(--saffron);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
 </head>
 <body>
+  <div class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <div class="meta"><strong>Bhajjoray — Sound of India</strong> (Android App) · Effective Date: December 24, 2026</div>
+    </header>
 
-<div class="container">
-    <h1>Privacy Policy – Bhajjoray</h1>
-    <p><strong>Last Updated:</strong> December 13, 2026</p>
+    <p>
+      Bhajjoray (“we”, “our”, “us”) respects your privacy. This Privacy Policy explains how information is handled
+      when you use the Bhajjoray Android application, including devotional audio streaming, Bhagavad Gita,
+      Chalisas, Vrat Kathas, Panchang, on-device Kundali, and the optional Ask/Voice AI assistant.
+    </p>
 
-    <p>Bhajjoray (“we”, “our”, “us”) provides a devotional bhajan player, Vedic utility, and documentary application and website available for users worldwide across mobile and Android TV. We respect your privacy and are committed to protecting user information.</p>
+    <div class="highlight">
+      <strong>Core Principle:</strong> We do <strong>not</strong> require user accounts, we do <strong>not</strong> sell your data,
+      and our internal AI research logs store <strong>only anonymized question-and-answer text</strong> — with zero user,
+      device, IP, location, or birth-detail identifiers.
+    </div>
 
-    <h2>Information We Collect</h2>
-    <p>Bhajjoray does not require registration or personal information to access or use the App or Website. We do not collect your name, email, phone number, contacts, photos, or any sensitive personal data.</p>
+    <h2>1. Anonymous AI Q&amp;A Logging for Internal Research</h2>
+    <div class="card">
+      <p>
+        When you use Bhajjoray’s Ask/Voice Search or Bhagavad Gita AI assistant, anonymized question-and-answer pairs may
+        be logged <strong>strictly for our internal research</strong> (improving scriptural accuracy, Hindi/English quality,
+        and devotional content coverage). These logs are <strong>not</strong> displayed to other users, <strong>not</strong> used
+        to build user profiles, and <strong>not</strong> used for advertising.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Field Stored</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>id</code></td><td>Random UUID v4 generated on our server (not linked to any user or device)</td></tr>
+          <tr><td><code>question</code></td><td>Text query after automated on-device PII scrubbing (max 300 characters)</td></tr>
+          <tr><td><code>answer</code></td><td>Generated app/AI answer text after PII scrubbing (max 4,000 characters)</td></tr>
+          <tr><td><code>date</code></td><td>UTC calendar date (<code>YYYY-MM-DD</code>)</td></tr>
+          <tr><td><code>time</code></td><td>UTC time (<code>HH:mm:ss</code>)</td></tr>
+          <tr><td><code>language</code></td><td>Answer language code (<code>en</code> or <code>hi</code>)</td></tr>
+        </tbody>
+      </table>
+      <p><strong>What is strictly NOT stored with research logs:</strong></p>
+      <ul>
+        <li>No name, email address, phone number, or account ID</li>
+        <li>No device ID, Android ID, Advertising ID, or FCM token</li>
+        <li>No IP address, device model, OS version, or GPS/city location (explicitly discarded at ingestion)</li>
+        <li>No raw voice audio recordings (speech-to-text is processed by your device’s speech service)</li>
+        <li>No Kundali / birth-chart details, birth dates, birth times, or birth places</li>
+      </ul>
+      <p>
+        <strong>Automated PII Filtering &amp; User Guidance:</strong> Before leaving your device, our app applies automated
+        redaction to remove obvious personal details (emails, phone numbers, ID numbers, self-introduced names, and explicit
+        dates of birth). Still, please avoid sharing sensitive personal, medical, legal, or financial information in the Ask box.
+      </p>
+      <p>
+        <strong>Storage &amp; Future AI Analysis:</strong> Research logs are stored encrypted in transit (HTTPS) and at rest
+        in <strong>Microsoft Azure Cosmos DB (Central India region)</strong>. We may analyze aggregated, anonymized logs
+        using <strong>Microsoft Azure AI / LLM services</strong> inside the same region to evaluate and improve Bhajjoray.
+        Logs are automatically purged after <strong>18 months</strong> (time-to-live retention).
+      </p>
+      <p>
+        <strong>Opt Out Anytime:</strong> You can disable anonymous research logging at any time directly in the app via
+        <strong>Menu (⋮) → Anonymous AI Research Logs</strong>.
+      </p>
+    </div>
 
-    <h2>Location Information (Optional)</h2>
-    <p>With your permission, the App accesses your approximate or precise device location solely to calculate accurate local Vedic Panchang timings and to detect your city in the Puja Store &amp; Bhajan Organiser Finder. Location data is used only for these features in real time and is not stored on our servers, sold, or used for advertising or tracking. You may deny location permission and enter a city manually.</p>
+    <h2>2. On-Device Kundali &amp; Birth Details</h2>
+    <p>
+      Your birth date, birth time, birthplace, and generated Vedic Kundali chart are calculated locally on your device.
+      Queries asking to generate a Kundali are intercepted on-device, <strong>never logged to our research database</strong>,
+      and personal birth identifiers are stripped before any optional astrological interpretation request.
+    </p>
 
-    <h2>Voice Search (Optional – RECORD_AUDIO)</h2>
-    <p>With your explicit permission, push-to-talk Voice Search activates only when tapped by you and uses Android's speech recognition service to convert your spoken query into text for searching bhajans, scriptures, or features. Bhajjoray does not record in the background and does not store raw voice audio on our servers.</p>
+    <h2>3. Real-Time AI Responses</h2>
+    <p>
+      When online, the Ask/Voice and Gita AI assistants may send your query together with relevant passages from Bhajjoray’s
+      verified library to <strong>Google Gemini API</strong> (directly or via our stateless Cloudflare Worker proxy) solely
+      to generate your immediate response. No account or device identifier is attached.
+    </p>
 
-    <h2>Kundali &amp; Birth Chart Inputs</h2>
-    <p>Date, time, and place of birth entered in the Birth Chart (Kundali) feature are processed locally on your device to calculate astronomical charts and are not stored on Bhajjoray servers. When you request optional AI-generated astrological predictions, only the derived chart summary details needed to generate the reading are sent in real time to Google's Gemini API and are not retained on Bhajjoray servers.</p>
+    <h2>4. Other App Services &amp; Third-Party SDKs</h2>
+    <ul>
+      <li><strong>Anonymous Playback Counts:</strong> Daily bhajan play counts (song title, date, count) are aggregated in Google Cloud Firestore to improve playlists.</li>
+      <li><strong>Firebase (Google LLC):</strong> Used for Analytics, Performance Monitoring, Remote Config, and optional notifications.</li>
+      <li><strong>Google AdMob:</strong> Displays ads to free-tier users. AdMob may process device identifiers per <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.</li>
+      <li><strong>Google Play Billing:</strong> Processes optional ad-free subscriptions securely; Bhajjoray never receives or stores your payment card details.</li>
+      <li><strong>Location (Optional):</strong> Only used if you explicitly open Nearby Puja Stores / Finder to show nearby shops and organisers.</li>
+      <li><strong>Microphone (Optional):</strong> Only activated when you tap the Voice/Mic button to convert speech to text on your device.</li>
+    </ul>
 
-    <h2>Notifications &amp; Alarms (Optional)</h2>
-    <p>If enabled, notification and exact-alarm permissions are used solely for local Vrat &amp; Festival reminders, daily Panchang alerts, home screen widget updates, and scheduled Autoplay.</p>
+    <h2>5. Data Protection Rights (India DPDP Act 2023 &amp; GDPR)</h2>
+    <p>
+      We practice strict data minimization and purpose limitation. Because anonymous research logs contain no user, account,
+      or device identifiers, individual records cannot be traced back to you for post-hoc lookup or deletion; however, all
+      logs automatically expire after 18 months, and you can opt out of future logging in-app at any time.
+    </p>
 
-    <h2>YouTube API Services &amp; Third-Party Links</h2>
-    <p>Features including <strong>See India (Beta)</strong> and <strong>Live Darshan (Beta)</strong> use YouTube API Services and embedded YouTube players to display authorized streams and documentary videos. Tapping <strong>Like</strong>, <strong>Subscribe</strong>, <strong>Share</strong>, or <strong>Watch on YouTube</strong> may open YouTube inside an in-app browser sheet (Chrome Custom Tabs) or the official YouTube app.</p>
-    <p>Information processed by Google/YouTube services is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>. Users who authorize any Google account access can review or revoke permissions at any time via <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener noreferrer">Google Security Settings</a>.</p>
+    <h2>6. Children’s Privacy</h2>
+    <p>
+      Bhajjoray is suitable for a general devotional audience. We do not knowingly collect personal information from
+      children under 13 (or the applicable age of digital consent in your jurisdiction).
+    </p>
 
-    <h2>Usage &amp; Diagnostics</h2>
-    <p>Basic non-personal technical data such as crash logs or performance analytics may be automatically provided by your device, Firebase Performance/Analytics, or Google Play to help maintain and improve service stability. This information cannot be used to identify you.</p>
+    <h2>7. Changes &amp; Contact</h2>
+    <p>
+      We may update this Privacy Policy periodically by posting the revised version at
+      <a href="https://bhajjoray.com/privacy.html">https://bhajjoray.com/privacy.html</a>.
+      For questions or privacy requests, please write to us at
+      <a href="mailto:query@bhajjoray.com">query@bhajjoray.com</a>.
+    </p>
 
-    <h2>Limited Advertising</h2>
-    <p>The Bhajjoray App and Website may display limited advertisements. These ads may be served through Google Ads / Google AdMob, which may use non-personal technical identifiers to manage ad performance and avoid repetition. Bhajjoray does not collect or store any personally identifiable information for advertising purposes. Users may control ad personalization from the device or Google account settings.</p>
-
-    <h2>Premium Billing</h2>
-    <p>Any premium feature subscriptions are securely processed and handled directly by Google Play Billing. Bhajjoray does not access or store any payment information.</p>
-
-    <h2>Content &amp; Copyright</h2>
-    <p>All audio bhajans, images, artwork and app content are copyrighted intellectual property of Bhajjoray. Reuse, distribution, or copying is not permitted without written permission.</p>
-
-    <h2>Children’s Privacy</h2>
-    <p>The service is intended for a general audience. We do not collect personal information from children.</p>
-
-    <h2>Terms of Service</h2>
-    <p>Your use of Bhajjoray is also subject to our <a href="https://bhajjoray.com/terms.html">Terms of Service</a>.</p>
-
-    <h2>Updates</h2>
-    <p>This Privacy Policy may be updated periodically. Continued use of the App or Website constitutes acceptance of the latest version.</p>
-
-    <h2>Contact</h2>
-    <p>📧 <a href="mailto:query@bhajjoray.com">query@bhajjoray.com</a></p>
-</div>
-
+    <footer>
+      © 2026 Bhajjoray. All rights reserved. · <a href="https://bhajjoray.com/terms.html">Terms of Service</a>
+    </footer>
+  </div>
 </body>
 </html>
