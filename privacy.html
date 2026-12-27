@@ -89,7 +89,7 @@
   <div class="container">
     <header>
       <h1>Privacy Policy</h1>
-      <div class="meta"><strong>Bhajjoray — Sound of India</strong> (Android App) · Effective Date: December 24, 2026</div>
+      <div class="meta"><strong>Bhajjoray — Sound of India</strong> (Android App) · Effective Date: December 27, 2026</div>
     </header>
 
     <p>
@@ -100,17 +100,27 @@
 
     <div class="highlight">
       <strong>Core Principle:</strong> We do <strong>not</strong> require user accounts, we do <strong>not</strong> sell your data,
-      and our internal AI research logs store <strong>only anonymized question-and-answer text</strong> — with zero user,
-      device, IP, location, or birth-detail identifiers.
+      and our optional anonymous AI &amp; voice research logs are <strong>OFF by default (opt-in only)</strong> — storing zero user,
+      device, IP, location, audio, or Kundali/birth-detail identifiers.
     </div>
 
-    <h2>1. Anonymous AI Q&amp;A Logging for Internal Research</h2>
+    <h2>1. Optional Anonymous AI Q&amp;A &amp; Voice Interaction Logging (Opt-In Only)</h2>
     <div class="card">
       <p>
-        When you use Bhajjoray’s Ask/Voice Search or Bhagavad Gita AI assistant, anonymized question-and-answer pairs may
-        be logged <strong>strictly for our internal research</strong> (improving scriptural accuracy, Hindi/English quality,
-        and devotional content coverage). These logs are <strong>not</strong> displayed to other users, <strong>not</strong> used
-        to build user profiles, and <strong>not</strong> used for advertising.
+        Anonymous research logging is <strong>disabled (OFF) by default</strong>. Nothing is sent to our research servers
+        unless you actively opt in by checking the consent box in the in-app consent dialog or via
+        <strong>Menu (⋮) → Anonymous AI Research Logs</strong>. The app works identically whether you opt in or not.
+      </p>
+      <p>
+        <strong>What is logged ONLY if you explicitly opt in:</strong>
+      </p>
+      <ul>
+        <li><strong>Anonymous AI spiritual Q&amp;A text:</strong> Question-and-answer pairs from Ask Bhajjoray and Bhagavad Gita Ask Me (scrubbed of personal info) to improve scriptural accuracy and Hindi/English quality.</li>
+        <li><strong>Anonymous voice/search commands &amp; match outcomes:</strong> Short text commands (prefixed <code>[VOICE_CMD]</code> or <code>[APP_CMD]</code>) and the matched feature/category tag (prefixed <code>[APP_INTERACTION]</code>) to improve Indian-accent voice recognition and app usability.</li>
+      </ul>
+      <p>
+        These logs are used <strong>strictly for our internal research</strong>. They are <strong>not</strong> displayed to other users,
+        <strong>not</strong> used to build user profiles, and <strong>not</strong> used for advertising.
       </p>
       <table>
         <thead>
@@ -118,20 +128,20 @@
         </thead>
         <tbody>
           <tr><td><code>id</code></td><td>Random UUID v4 generated on our server (not linked to any user or device)</td></tr>
-          <tr><td><code>question</code></td><td>Text query after automated on-device PII scrubbing (max 300 characters)</td></tr>
-          <tr><td><code>answer</code></td><td>Generated app/AI answer text after PII scrubbing (max 4,000 characters)</td></tr>
+          <tr><td><code>question</code></td><td>Q&amp;A question or prefixed voice/app command after automated on-device PII scrubbing (max 300 characters)</td></tr>
+          <tr><td><code>answer</code></td><td>Generated app/AI answer or <code>[APP_INTERACTION]</code> outcome tag after PII scrubbing (max 4,000 characters)</td></tr>
           <tr><td><code>date</code></td><td>UTC calendar date (<code>YYYY-MM-DD</code>)</td></tr>
           <tr><td><code>time</code></td><td>UTC time (<code>HH:mm:ss</code>)</td></tr>
-          <tr><td><code>language</code></td><td>Answer language code (<code>en</code> or <code>hi</code>)</td></tr>
+          <tr><td><code>language</code></td><td>Language code (<code>en</code> or <code>hi</code>)</td></tr>
         </tbody>
       </table>
       <p><strong>What is strictly NOT stored with research logs:</strong></p>
       <ul>
-        <li>No name, email address, phone number, or account ID</li>
+        <li>No name, email address, phone number, Aadhaar/PAN, or account ID</li>
         <li>No device ID, Android ID, Advertising ID, or FCM token</li>
         <li>No IP address, device model, OS version, or GPS/city location (explicitly discarded at ingestion)</li>
         <li>No raw voice audio recordings (speech-to-text is processed by your device’s speech service)</li>
-        <li>No Kundali / birth-chart details, birth dates, birth times, or birth places</li>
+        <li>No Kundali / birth-chart details, birth dates, birth times, or birth places (strictly blocked)</li>
       </ul>
       <p>
         <strong>Automated PII Filtering &amp; User Guidance:</strong> Before leaving your device, our app applies automated
@@ -139,14 +149,15 @@
         dates of birth). Still, please avoid sharing sensitive personal, medical, legal, or financial information in the Ask box.
       </p>
       <p>
-        <strong>Storage &amp; Future AI Analysis:</strong> Research logs are stored encrypted in transit (HTTPS) and at rest
-        in <strong>Microsoft Azure Cosmos DB (Central India region)</strong>. We may analyze aggregated, anonymized logs
-        using <strong>Microsoft Azure AI / LLM services</strong> inside the same region to evaluate and improve Bhajjoray.
-        Logs are automatically purged after <strong>18 months</strong> (time-to-live retention).
+        <strong>Storage &amp; Future AI Analysis:</strong> Opt-in research logs are stored encrypted in transit (HTTPS) and at rest
+        on secure cloud infrastructure. We may analyze aggregated, anonymized logs using internal tools and automated AI
+        quality-evaluation systems strictly to improve Bhajjoray. Logs are automatically purged after <strong>18 months</strong>
+        (time-to-live retention).
       </p>
       <p>
-        <strong>Opt Out Anytime:</strong> You can disable anonymous research logging at any time directly in the app via
-        <strong>Menu (⋮) → Anonymous AI Research Logs</strong>.
+        <strong>Withdraw Consent Anytime:</strong> You can withdraw your consent and disable anonymous research logging at any time
+        directly in the app via <strong>Menu (⋮) → Anonymous AI Research Logs</strong> with immediate effect. Once turned off,
+        no further Q&amp;A or voice/app interaction logs are sent to our research servers. The app functions identically either way.
       </p>
     </div>
 
@@ -176,9 +187,19 @@
 
     <h2>5. Data Protection Rights (India DPDP Act 2023 &amp; GDPR)</h2>
     <p>
-      We practice strict data minimization and purpose limitation. Because anonymous research logs contain no user, account,
-      or device identifiers, individual records cannot be traced back to you for post-hoc lookup or deletion; however, all
-      logs automatically expire after 18 months, and you can opt out of future logging in-app at any time.
+      We practice strict data minimization, purpose limitation, and privacy by default. Our lawful basis for optional
+      anonymous AI Q&amp;A and voice/app interaction logging is your <strong>explicit, unbundled opt-in consent</strong>
+      (GDPR Art. 6(1)(a) &amp; Art. 7; India DPDP Act 2023 Section 6). Your consent decision, timestamp, and notice version
+      are recorded locally on your device, and you may withdraw consent anytime with equal ease via
+      <strong>Menu (⋮) → Anonymous AI Research Logs</strong>.
+    </p>
+    <p>
+      Because anonymous research logs contain no user, account, or device identifiers, individual historical records
+      cannot be traced back to you for post-hoc lookup or deletion; however, all logs automatically expire after 18 months,
+      and withdrawing consent immediately stops all future logging. You also have the right to lodge a complaint with the
+      <strong>Data Protection Board of India</strong> (under the DPDP Act 2023) or your local EU/UK Supervisory Authority
+      (under the GDPR). For privacy inquiries or Grievance Officer requests, write to
+      <a href="mailto:query@bhajjoray.com">query@bhajjoray.com</a>.
     </p>
 
     <h2>6. Children’s Privacy</h2>
